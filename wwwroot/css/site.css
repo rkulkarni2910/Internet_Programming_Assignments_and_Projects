@@ -1,0 +1,71 @@
+/* Converter page custom styles */
+.converter-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.converter-container h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 32px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    min-width: 150px;
+    margin-bottom: 0;
+    margin-right: 15px;
+    font-weight: 600;
+}
+
+.form-control {
+    flex: 1;
+    max-width: 250px;
+}
+
+.btn {
+    margin-right: 10px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.form-row label {
+    min-width: 180px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 0;
+    margin-right: 15px;
+}
+
+.form-input {
+    width: 60%;
+    font-size: 1.2rem;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #f8f8f8;
+}
+
+.form-row.buttons {
+    margin-top: 30px;
+    justify-content: flex-start;
+}
+
+.btn {
+    font-size: 1.1rem;
+    margin-right: 10px;
+    padding: 6px 18px;
+}

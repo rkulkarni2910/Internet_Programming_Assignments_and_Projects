@@ -1,0 +1,26 @@
+﻿@model MetricSystem.Models.TemperatureConverterModel
+
+@{
+    ViewData["Title"] = "Convert Fahrenheit to Celsius";
+}
+
+<div class="converter-container">
+    <h1>Convert Fahrenheit to Celsius</h1>
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <form asp-action="Index" method="post">
+        <div class="form-row">
+            <label asp-for="FahrenheitValue">Fahrenheit Value</label>
+            <input asp-for="FahrenheitValue" class="form-input" type="text" />
+        </div>
+        <div class="form-row">
+            <label asp-for="CelsiusValue">Celsius Value</label>
+            <input asp-for="CelsiusValue" class="form-input" readonly value="@(Model.CelsiusValue.HasValue ? Model.CelsiusValue.Value.ToString() : string.Empty)" />
+        </div>
+        <div class="form-row buttons">
+            <button type="submit" class="btn btn-primary">Convert</button>
+            <a href="@Url.Action("Index", "Home")" class="btn btn-secondary" style="text-decoration:none;">Clear</a>
+        </div>
+    </form>
+</div>
+
+
